@@ -5,7 +5,7 @@ export const personalData = {
   phone: "9789359426",
   linkedin: "https://www.linkedin.com/in/seenu-g-611a19342/",
   // Shortened summary for better readability
-  summary: "React.js Developer with 2 years of experience in enterprise-level ERP software. Specialized in reusable components, RBAC implementation, and frontend performance optimization. Skilled in building responsive, scalable interfaces in Agile teams."
+  summary: "MERN Stack Developer with 2 years of experience building scalable web applications using MongoDB, Express.js, React.js, and Node.js. Skilled in RESTful APIs, JWT authentication, responsive UI development, third-party API integration, and performance optimization, with working knowledge of Git, GitHub, Postman, Agile, and basic AWS concepts. "
 };
 
 export const skills = {
@@ -13,8 +13,8 @@ export const skills = {
   frameworks: ["React.js", "Redux","React Router", "Axios", "React Testing Library"],
   styling: ["Tailwind CSS", "Bootstrap", "Material UI",  "CSS Flexbox", "CSS Grid", "SASS/SCSS"],
   api: ["REST API", "Axios", "Fetch API", "Postman"],
-  tools: ["Git", "GitHub", "VS Code", "Webpack", "Vite", "Figma",  "npm"],
-  backend: ["Node.js", "Express.js", "MongoDB", "Firebase", "SQL"]
+  Tools: ["Git", "GitHub", "VS Code", "Webpack", "Vite", "Figma",  "npm", " Agile Methodology "],
+  backend: ["Node.js", "Express.js", "MongoDB", "SQL"]
 };
 
 export const experience = {

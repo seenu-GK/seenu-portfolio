@@ -42,7 +42,7 @@ const Hero = () => {
         <div className="hero-content">
           <div className={`hero-text ${animationsStarted ? 'animate-text' : ''}`}>
             <div className={`badge ${animationsStarted ? 'animate-badge' : ''}`}>
-              <i className="fas fa-code"></i> Frontend Developer
+              <i className="fas fa-code"></i> MERN Stack Developer
             </div>
             <h1 className={`hero-title ${animationsStarted ? 'animate-title' : ''}`}>
               Hi, I'm <span className="highlight typing-name">{displayName}</span>
