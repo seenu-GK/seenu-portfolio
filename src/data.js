@@ -5,7 +5,7 @@ export const personalData = {
   phone: "9789359426",
   linkedin: "https://www.linkedin.com/in/seenu-g-611a19342/",
   // Shortened summary for better readability
-  summary: "MERN Stack Developer with 2 years of experience building scalable web applications using MongoDB, Express.js, React.js, and Node.js. Skilled in RESTful APIs, JWT authentication, responsive UI development, third-party API integration, and performance optimization, with working knowledge of Git, GitHub, Postman, Agile, and basic AWS concepts. "
+  summary: "Frontend React Developer with 1+ years of experience building scalable web applications using MongoDB, Express.js, React.js, and Node.js. Skilled in RESTful APIs, JWT authentication, responsive UI development, third-party API integration, and performance optimization, with working knowledge of Git, GitHub, Postman, Agile, and basic AWS concepts. "
 };
 
 export const skills = {
